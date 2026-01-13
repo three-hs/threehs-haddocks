@@ -1,4 +1,4 @@
-:ramen: :fish: three-haddocks
+🧊 :fish: three-haddocks
 ============================
 
 See [live](https://three-hs.github.io/threehs-haddocks/).
